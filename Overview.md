@@ -10,7 +10,8 @@ There needs to exist a simple, low-cost, highly distributable CRM that is tailor
 We are building on the Wordpress platform because of its open-source availability, simplicity of installation, numerous low cost hosting options, multi-lingual support, substantial configurability and customization, giant development community and resources, (soon to be) native REST API, mobile readiness, and healthy market place for distributing themes and plugins. 
 
 ###Contents
-- Installation
+- DMM CRM Core
+- How to Install
 - M2DMM Workflow
 - Roles
 - Capabilities
