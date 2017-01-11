@@ -13,7 +13,7 @@ We are building on the Wordpress platform because of its open-source availabilit
 - [[1. DMM CRM Core|DMM-CRM-Core]]
 - How to Install
 - M2DMM Workflow
-- Roles
+- [[Roles|Roles]]
 - Capabilities
 - Post Types
 - Required Plugins
