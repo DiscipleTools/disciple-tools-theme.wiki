@@ -1,0 +1,1 @@
+Capabilities in Wordpress describe the permissions that a user or group of users have to do something inside the Wordpress application framework. With the DMM CRM we have developed these specific Roles and Capabilities based on the M2DMM workflow.
