@@ -17,3 +17,4 @@ We are building on the Wordpress platform because of its open-source availabilit
 - [[Capabilities|Capabilities]]
 - [[Post Types|Post-Types]]
 - [[Required Plugins|Required-Plugins]]
+- [[Terms, Variables, Functions|Terms-Variables-Functions]]
