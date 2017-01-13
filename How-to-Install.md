@@ -12,3 +12,5 @@ Open up your Wordpress site, login to your WP-Admin panel. Then open "Appearance
 At the top of the "Add New" screen, select the "Upload Theme" button at the top of the page. 
 
 ##Step 4
+Upload the zip file from your desktop.
+Once uploaded, "Activate" the theme.
