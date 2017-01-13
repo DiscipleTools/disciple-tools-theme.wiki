@@ -7,7 +7,8 @@ The goal of the project in incredibly simple and fast launch of the DMM CRM syst
 
 ##Step 2
 - Open up your Wordpress site, login to your WP-Admin panel. 
-- Then open "Appearance > Themes". At the top of the Themes page, select the "Add New" button.
+- Then open "Appearance > Themes" from the Admin menu. 
+- At the top of the Themes page, select the "Add New" button.
 
 ##Step 3
 - At the top of the "Add New" screen, select the "Upload Theme" button at the top of the page. 
