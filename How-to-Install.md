@@ -12,7 +12,7 @@ The goal of the project in incredibly simple and fast launch of the DMM CRM syst
 
 ##Step 3
 - At the top of the "Add New" screen, select the "Upload Theme" button at the top of the page. 
+- Upload the zip file from your desktop.
 
 ##Step 4
-- Upload the zip file from your desktop.
 - Once uploaded, "Activate" the theme.
