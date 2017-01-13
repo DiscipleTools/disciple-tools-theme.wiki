@@ -1,0 +1,1 @@
+Text Domain is dmmcrm. This is used through out the code to specify the language translation domain.
