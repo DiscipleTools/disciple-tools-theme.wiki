@@ -1,7 +1,7 @@
 # Contact Creation (WIP)
-**This page is a work in progress. The code is being made to follow this documentation **
+**This page is a work in progress. The code is being made to follow this documentation**
 
-In code [Create contact funtion](https://github.com/DiscipleTools/disciple-tools-theme/blob/7ae12b653c62e995af71c15c64b65888d8e0f4d2/dt-contacts/contacts.php#L114)
+The the contact library: [Create contact function](https://github.com/DiscipleTools/disciple-tools-theme/blob/7ae12b653c62e995af71c15c64b65888d8e0f4d2/dt-contacts/contacts.php#L114)
 
 ## Parameters 
 `create_contact( array $fields = [], $check_permissions = true )`
@@ -14,6 +14,10 @@ In code [Create contact funtion](https://github.com/DiscipleTools/disciple-tools
 - data: A JSON string of fields
 - contentType: "application/json; charset=UTF-8",
 - dataType: "json",
+
+## Returns
+- in $contact_id, the id of the newly created contact
+- WP_ERROR, in the case something went wrong.
 
 ## Fields
 Fields have different types. Each type will need it's own syntax.
@@ -66,6 +70,13 @@ $fields = [
 ```
 
 ### Custom
+- assigned_to //int, a user id
+- subassigned //int, a contact id
+```
+$fields = [
+   "assigned_to" => 4  //the id of the user
+]
+```
 
 ### Number
 - quick_button_no_answer
