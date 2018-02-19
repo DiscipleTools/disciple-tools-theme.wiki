@@ -1,1 +1,0 @@
-These are a list of the required plugins for the system.
