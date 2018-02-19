@@ -1,3 +1,3 @@
-# API
-## Contacts
-### Create Contact
+## API
+### Contacts
+1. [[Create Contact|Create-Contact]]
