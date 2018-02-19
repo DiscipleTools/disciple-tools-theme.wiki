@@ -16,25 +16,41 @@ In code [Create contact funtion](https://github.com/DiscipleTools/disciple-tools
 
 ## Fields
 Fields have different types. Each type will need it's own syntax.
+The list of fields will changed based on your install. For a list of available fields have a look at: [Contact Post Type page](https://github.com/DiscipleTools/disciple-tools-theme/blob/master/dt-contacts/contacts-post-type.php)
 
-- Text
-  - name
-  -
+### Text
+Field examples:
+  - title
+```  
+fields = [
+  "title" => "John Doe" 
+]
+```
 
-- key_select
+### key_select
+Field examples:
   - overall_status
   - seeker_path
 
 The options for each of these can be found in the [Contact Post Type page](https://github.com/DiscipleTools/disciple-tools-theme/blob/master/dt-contacts/contacts-post-type.php)
+The key is used to set save the field instead of the value.
 ```
 fields = [
    overall_status => "established"
 ]
 ```
 
+### Contact Fields
+- Phone
+- Email
+- Address
+
+In the create function this is the same as the 
+
+```
 
 
-
+```
 
 
 ## Fields example
