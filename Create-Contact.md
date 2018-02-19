@@ -1,4 +1,5 @@
-# Contact Creation
+# Contact Creation (WIP)
+**This page is a work in progress. The code is being made to follow this documentation **
 
 In code [Create contact funtion](https://github.com/DiscipleTools/disciple-tools-theme/blob/7ae12b653c62e995af71c15c64b65888d8e0f4d2/dt-contacts/contacts.php#L114)
 
@@ -36,7 +37,7 @@ The options for each of these can be found in the [Contact Post Type page](https
 The key is used to set save the field instead of the value.
 ```
 fields = [
-   overall_status => "established"
+   "overall_status" => "established"
 ]
 ```
 
@@ -45,17 +46,66 @@ fields = [
 - Email
 - Address
 
-In the create function this is the same as the 
+The are separate from the text fields because there can be more than one of each. A contact can have several phone numbers. Once created each phone number will have it's own id.
 
 ```
-
-
+$fields = [
+  "phone" => [
+    ["value" => "43 42 45 43"],
+    ["value" => "94 39 29 39"]
+  ] 
+]
 ```
 
+### Date
+- baptism_date
+```
+$fields = [
+  "baptism_date" => "2018-12-31" //format Y-m-d
+]
+```
+
+### Custom
+
+### Number
+- quick_button_no_answer
+- quick_button_phone_off
+- quick_button_phone_off
+- quick_button_contact_established
+- quick_button_meeting_scheduled
+- quick_button_meeting_complete
+- quick_button_no_show
+```
+$fields = [
+  "quick_button_no_answer" => 3
+]
+```
+
+### Connections
+- locations
+- groups
+- baptized_by
+- baptized 
+- coaching 
+- coached_by
+
+```
+$fields = [
+  "locations" => [ "1", "9" ]
+]
+```
 
 ## Fields example
 ```
 $fields = [
-
+  "title" => "Bob",
+  "overall_status" => "established",
+  "phone" => [
+    ["value" => "43 42 45 43"],
+    ["value" => "94 39 29 39"]
+  ],
+  "locations" => [ "1", "9" ],
+  "quick_button_no_answer" => 3,
+  "baptism_date" => "2017-11-34",
 ]
 ```
