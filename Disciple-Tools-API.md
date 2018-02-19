@@ -1,4 +1,4 @@
-### Contacts
+# Contacts
 
 ## Contact creation
 
