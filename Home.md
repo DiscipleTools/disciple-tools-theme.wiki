@@ -10,12 +10,5 @@ There needs to exist a simple, low-cost, highly distributable DRM that is tailor
 We are building on the Wordpress platform because of its open-source availability, simplicity of installation, numerous low cost hosting options, multi-lingual support, substantial configurability and customization, giant development community and resources, native REST API, mobile readiness, and healthy market place for distributing themes and plugins.
 
 ### Contents
-- [[Requirements|Requirements]]
-- [[Disciple Tools Core|Disciple-Tools-Core]]
-- [[How to Install|How-to-Install]]
-- [[M2DMM Workflow|M2DMM-Workflow]]
-- [[Roles|Roles]]
-- [[Capabilities|Capabilities]]
-- [[Post Types|Post-Types]]
-- [[Required Plugins|Required-Plugins]]
+- [[API|Disciple-Tools-API]]
 - [[Terms, Variables, Functions|Terms-Variables-Functions]]
