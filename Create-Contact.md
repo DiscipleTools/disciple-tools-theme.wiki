@@ -5,7 +5,7 @@ The the contact library: [Create contact function](https://github.com/DiscipleTo
 
 ## Parameters 
 `create_contact( array $fields = [], $check_permissions = true )`
-- fields: an array of fields like name, phone number corresponding to the new contact. More details below.
+- fields (Required):  an array of fields like name, phone number corresponding to the new contact. More details below.
 - check_permissions: check if the signed in user has the permission to perform this action. By default this should be true, unless this is called by an automated process.
 
 ## Rest API:
@@ -46,15 +46,15 @@ fields = [
 ```
 
 ### Contact Fields
-- Phone
-- Email
-- Address
+- phone_numbers
+- emails
+- addresses
 
 The are separate from the text fields because there can be more than one of each. A contact can have several phone numbers. Once created each phone number will have it's own id.
 
 ```
 $fields = [
-  "phone" => [
+  "phone_numbers" => [
     ["value" => "43 42 45 43"],
     ["value" => "94 39 29 39"]
   ] 
@@ -95,10 +95,12 @@ $fields = [
 ### Connections
 - locations
 - groups
+- people_groups
 - baptized_by
 - baptized 
 - coaching 
 - coached_by
+- subassigned
 
 ```
 $fields = [
