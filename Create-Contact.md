@@ -1,7 +1,7 @@
 # Contact Creation (WIP)
 **This page is a work in progress. The code is being made to follow this documentation**
 
-The the contact library: [Create contact function](https://github.com/DiscipleTools/disciple-tools-theme/blob/7ae12b653c62e995af71c15c64b65888d8e0f4d2/dt-contacts/contacts.php#L114)
+The function source code: [Create contact function](https://github.com/DiscipleTools/disciple-tools-theme/blob/7ae12b653c62e995af71c15c64b65888d8e0f4d2/dt-contacts/contacts.php#L114)
 
 ## Parameters 
 `create_contact( array $fields = [], $check_permissions = true )`
@@ -11,7 +11,7 @@ The the contact library: [Create contact function](https://github.com/DiscipleTo
 ## Rest API:
 - url: `https://example.com/wp-json/dt/v1/contact/create`
 - type: POST
-- data: A JSON string of fields
+- data: A JSON string of fields object. **Required** same format as defined below
 - contentType: "application/json; charset=UTF-8",
 - dataType: "json",
 
@@ -108,7 +108,7 @@ $fields = [
 ]
 ```
 
-## Fields example
+## Fields example together
 ```
 $fields = [
   "title" => "Bob",
@@ -121,4 +121,21 @@ $fields = [
   "quick_button_no_answer" => 3,
   "baptism_date" => "2017-11-34",
 ]
+Disciple_Tools_Contacts::create_contact( $fields, true )
+
+```
+## JavaScript example with REST
+```
+jQuery.ajax({
+  type: "POST",
+  data: JSON.stringify({
+    title:"bob", 
+    phone_numbers:[{value:"12324"}]
+  }),
+  contentType: "application/json; charset=utf-8",
+  dataType: "json",
+  url: wpApiSettings.root + `dt/v1/contact/create`,
+  beforeSend: function(xhr) {
+    xhr.setRequestHeader('X-WP-Nonce', wpApiSettings.nonce);
+  }                
 ```
