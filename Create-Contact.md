@@ -16,7 +16,7 @@ The function source code: [Create contact function](https://github.com/DiscipleT
 - dataType: "json",
 
 ## Returns
-- in $contact_id, the id of the newly created contact
+- int $contact_id, the id of the newly created contact
 - WP_ERROR, in the case something went wrong.
 
 ## Fields
