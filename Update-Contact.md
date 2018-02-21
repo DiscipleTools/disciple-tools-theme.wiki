@@ -1,23 +1,24 @@
-# Contact Creation (WIP)
+# Contact Updating (WIP)
 **This page is a work in progress. The code is being made to follow this documentation**
 
-The function source code: [Create contact function](https://github.com/DiscipleTools/disciple-tools-theme/blob/7ae12b653c62e995af71c15c64b65888d8e0f4d2/dt-contacts/contacts.php#L114)
+The function source code: [Create contact function](https://github.com/DiscipleTools/disciple-tools-theme/blob/7ae12b653c62e995af71c15c64b65888d8e0f4d2/dt-contacts/contacts.php#L288)
 
 ## Parameters 
-`create_contact( array $fields = [], $check_permissions = true )`
+`function update_contact( int $contact_id, array $fields, $check_permissions = true )`
+- contact_id (Required): the id of the contact you want to update
 - fields (Required):  an array of fields like name, phone number corresponding to the new contact. More details below.
 - check_permissions: check if the signed in user has the permission to perform this action. By default this should be true, unless this is called by an automated process.
 
 ## Rest API:
-- url: `https://example.com/wp-json/dt/v1/contact/create`
+- url: `https://example.com/wp-json/dt/v1/contact/[contact id]`
 - type: POST
 - data: A JSON string of fields object. **Required** same format as defined below
 - contentType: "application/json; charset=UTF-8",
 - dataType: "json",
 
 ## Returns
-- in $contact_id, the id of the newly created contact
-- WP_ERROR, in the case something went wrong.
+- The updated contact
+- WP_ERROR, in case something went wrong.
 
 ## Fields
 Fields have different types. Each type will need it's own syntax.
