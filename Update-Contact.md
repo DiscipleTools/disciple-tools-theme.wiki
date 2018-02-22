@@ -53,13 +53,19 @@ fields = [
 - contact_facebook
 - etc
 
-The are separate from the text fields because there can be more than one of each. A contact can have several phone numbers. Once created each phone number will have it's own id.
+The are separate from the text fields because there can be more than one of each. A contact can have several phone numbers. Once created each phone number will have it's own meta key.
+The example bellow demonstrated how to:
+- Create, if you don't include a key, a new field will be created
+- Update
+- Delete, including the delete flag will remove the number
+Phone numbers
 
 ```
 $fields = [
-  "conact_phone" => [
-    ["value" => "43 42 45 43"],
-    ["value" => "94 39 29 39"]
+  "contact_phone" => [
+    ["value" => "94 39 29 39"], //create
+    ["key" => "contact_phone_123", "value" => "43 42 45 43"],  //update
+    ["key" => "contact_phone_123", "delete" => true] //delete
   ] 
 ]
 ```
