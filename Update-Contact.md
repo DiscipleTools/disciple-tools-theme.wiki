@@ -47,15 +47,17 @@ fields = [
 ```
 
 ### Contact Fields
-- phone_numbers
-- emails
-- addresses
+- contact_phone
+- contact_email
+- contact_address
+- contact_facebook
+- etc
 
 The are separate from the text fields because there can be more than one of each. A contact can have several phone numbers. Once created each phone number will have it's own id.
 
 ```
 $fields = [
-  "phone_numbers" => [
+  "conact_phone" => [
     ["value" => "43 42 45 43"],
     ["value" => "94 39 29 39"]
   ] 
@@ -114,7 +116,7 @@ $fields = [
 $fields = [
   "title" => "Bob",
   "overall_status" => "established",
-  "phone" => [
+  "contact_phone" => [
     ["value" => "43 42 45 43"],
     ["value" => "94 39 29 39"]
   ],
@@ -131,7 +133,7 @@ jQuery.ajax({
   type: "POST",
   data: JSON.stringify({
     title:"bob", 
-    phone_numbers:[{value:"12324"}]
+    contact_phone:[{value:"12324"}]
   }),
   contentType: "application/json; charset=utf-8",
   dataType: "json",
