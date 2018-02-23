@@ -69,6 +69,14 @@ $fields = [
   ] 
 ]
 ```
+To change a detail on a contact method:
+```
+$fields = [
+  "contact_phone" => [
+    ["key" => "contact_phone_123", "verified" => true],  //update verified flag
+  ]
+]
+```
 
 ### Date
 - baptism_date
