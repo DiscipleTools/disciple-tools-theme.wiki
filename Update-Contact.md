@@ -80,7 +80,7 @@ $fields = [
 
 ### Custom
 - assigned_to //int, a user id
-- subassigned //int, a contact id
+
 ```
 $fields = [
    "assigned_to" => 4  //the id of the user
@@ -119,7 +119,7 @@ $fields = [
     "values" => [ 
       [ "value" => 1 ],
       [ "value" => 43, "delete" => true ]
-    ]
+    ],
     "force_values" => false // true will set locations to the values entries. removing all others
   ]
 ]
@@ -130,7 +130,7 @@ $fields = [
   "locations" => [
     "values" => [ 
       [ "value" => 5 ],
-    ]
+    ],
     "force_values" => true // true will set locations to the values entries. removing all others
   ]
 ]
@@ -147,7 +147,11 @@ $fields = [
     ["value" => "43 42 45 43"],
     ["value" => "94 39 29 39"]
   ],
-  "locations" => [ "1", "9" ],
+  "locations" => [ 
+    "values" => [
+      [ "value" => "9" ]
+    ]
+  ],
   "quick_button_no_answer" => 3,
   "baptism_date" => "2017-11-34",
 ]
