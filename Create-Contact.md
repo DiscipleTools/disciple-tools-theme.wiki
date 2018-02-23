@@ -46,15 +46,17 @@ fields = [
 ```
 
 ### Contact Fields
-- phone_numbers
-- emails
-- addresses
+- contact_phone
+- contact_email
+- contact_address
+- contact_facebook
+- etc
 
 The are separate from the text fields because there can be more than one of each. A contact can have several phone numbers. Once created each phone number will have it's own id.
 
 ```
 $fields = [
-  "phone_numbers" => [
+  "contact_phone" => [
     ["value" => "43 42 45 43"],
     ["value" => "94 39 29 39"]
   ] 
@@ -71,7 +73,6 @@ $fields = [
 
 ### Custom
 - assigned_to //int, a user id
-- subassigned //int, a contact id
 ```
 $fields = [
    "assigned_to" => 4  //the id of the user
@@ -104,7 +105,12 @@ $fields = [
 
 ```
 $fields = [
-  "locations" => [ "1", "9" ]
+  "locations" => [
+    "values" => [ 
+      [ "value" => 1 ],
+      [ "value" => 43]
+    ]
+  ]
 ]
 ```
 
@@ -113,11 +119,15 @@ $fields = [
 $fields = [
   "title" => "Bob",
   "overall_status" => "established",
-  "phone" => [
+  "contact_phone" => [
     ["value" => "43 42 45 43"],
     ["value" => "94 39 29 39"]
   ],
-  "locations" => [ "1", "9" ],
+  "locations" => [ 
+    "values" => [
+      [ "value" => "9" ]
+    ]
+  ],
   "quick_button_no_answer" => 3,
   "baptism_date" => "2017-11-34",
 ]
