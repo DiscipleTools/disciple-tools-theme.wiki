@@ -111,7 +111,7 @@ $fields = [
 - coached_by
 - subassigned
 
-Let say our contact is connected to locations with IDs 1, 3 and 43.
+Let's say our contact is connected to locations with IDs 1, 3 and 43.
 This example will add the location with ID 1 and will remove the location with ID 43. The contact with then be connected to locations 1 and 3
 ```
 $fields = [
@@ -119,15 +119,18 @@ $fields = [
     "values" => [ 
       [ "value" => 1 ],
       [ "value" => 43, "delete" => true ]
+    ]
     "force_values" => false // true will set locations to the values entries. removing all others
   ]
 ]
 ```
 This example will remove locations 1 and 3 and leave the contact connected to location 5:
+```
 $fields = [
   "locations" => [
     "values" => [ 
       [ "value" => 5 ],
+    ]
     "force_values" => true // true will set locations to the values entries. removing all others
   ]
 ]
