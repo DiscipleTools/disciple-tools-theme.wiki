@@ -6,7 +6,7 @@ Field examples:
   - title
 ```  
 fields = [
-  "title" => "John Doe" 
+  "title" => "John Doe's Awesome Group" 
 ]
 ```
 
