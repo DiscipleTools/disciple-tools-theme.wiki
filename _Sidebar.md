@@ -1,4 +1,4 @@
-## API
+## Developer Docs
 
 ### Rest API
 1. [[Introduction]]  
