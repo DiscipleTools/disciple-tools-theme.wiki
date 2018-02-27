@@ -7,10 +7,12 @@
 1. [[Create Contact|Create-Contact]]
 2. [[Update Contact]]
 3. [[Delete Contact]]
-4. [[Adding fields]]
 
 ### Groups
 1. [[Create Group|Create-Group]]
 2. [[Update Group]]
 3. [[Delete Group]]
-4. [[Adding fields]]
+
+### Fields
+- [[Fields format]]
+- [[Adding fields]]
