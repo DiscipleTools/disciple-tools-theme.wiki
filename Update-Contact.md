@@ -11,7 +11,7 @@ The function source code: [Update contact function](https://github.com/DiscipleT
 - array fields (Required):  an array of fields like name, phone number corresponding to the new contact. See [[Fields-format]]
 - bool check_permissions: check if the signed in user has the permission to perform this action. By default this should be true, unless this is called by an automated process.
 
-Returns: 
+### Returns: 
 - The updated contact
 - WP_ERROR, in case something went wrong.
 
