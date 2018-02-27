@@ -8,7 +8,7 @@ The function source code: [Create contact function](https://github.com/DiscipleT
 `Disciple_Tools_Contacts::create_contact( $fields, true );`
 
 ### Parameters 
-- array fields (Required):  an array of fields like name, phone number corresponding to the new contact. See [[Fields-format]]
+- array fields (Required):  an array of fields like name, phone number corresponding to the new contact. See [[Fields-format]].
 - check_permissions: check if the signed in user has the permission to perform this action. By default this should be true, unless this is called by an automated process.
 
 Returns
@@ -18,7 +18,7 @@ Returns
 ## Rest API:
 - url: `https://example.com/wp-json/dt/v1/contact/create`
 - type: POST
-- data: A JSON string of fields object. **Required** same format as defined below
+- data: A JSON string of fields object. See [[Fields-format]].
 - contentType: "application/json; charset=UTF-8",
 - dataType: "json",
 
