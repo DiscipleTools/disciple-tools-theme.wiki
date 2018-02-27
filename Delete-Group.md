@@ -1,0 +1,1 @@
+Deleting groups is not implemented. Contact support@disciple.tools to request it.
