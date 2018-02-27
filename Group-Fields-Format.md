@@ -26,7 +26,7 @@ Field examples:
 - church_leaders
 - church_commitment
 
-The options for each of these can be found in the [Contact Post Type page](https://github.com/DiscipleTools/disciple-tools-theme/blob/master/dt-groups/groups-post-type.php)
+The options for each of these can be found in the [Group Post Type page](https://github.com/DiscipleTools/disciple-tools-theme/blob/master/dt-groups/groups-post-type.php)
 The key is used to set save the field instead of the value.
 ```
 fields = [
@@ -137,7 +137,7 @@ $fields = [
   ],
   "start_date" => "2017-11-34",
 ]
-Disciple_Tools_Contacts::create_group( $fields, true )
+Disciple_Tools_Groupss::create_group( $fields, true )
 
 ```
 ## JavaScript example with REST
