@@ -30,12 +30,10 @@ fields = [
 - contact_facebook
 - etc
 
-The are separate from the text fields because there can be more than one of each. A contact can have several phone numbers. Once created each phone number will have it's own meta key.
-The example bellow demonstrated how to:
+There are three actions you can take:
 - Create, if you don't include a key, a new field will be created
-- Update
-- Delete, including the delete flag will remove the number
-Phone numbers
+- Update, include the key and value to update
+- Delete, including the key and the delete flag will remove the Phone number
 
 ```
 $fields = [
@@ -59,11 +57,11 @@ $fields = [
 - baptism_date
 ```
 $fields = [
-  "baptism_date" => "2018-12-31" //format Y-m-d
+  "baptism_date" => "2018-12-31" //format yyyy-mm-dd
 ]
 ```
 
-### Custom
+### user_select
 - assigned_to //int, a user id
 
 ```
@@ -97,7 +95,7 @@ $fields = [
 - subassigned
 
 Let's say our contact is connected to locations with IDs 1, 3 and 43.
-This example will add the location with ID 1 and will remove the location with ID 43. The contact with then be connected to locations 1 and 3
+This example will add the location with ID 1 and will remove the location with ID 43. The contact will then be connected to locations 1 and 3
 ```
 $fields = [
   "locations" => [
