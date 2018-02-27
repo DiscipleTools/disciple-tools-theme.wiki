@@ -11,7 +11,7 @@ The function source code: [Create contact function](https://github.com/DiscipleT
 - array fields (Required):  an array of fields like name, phone number corresponding to the new contact. See [[Fields-format]].
 - check_permissions: check if the signed in user has the permission to perform this action. By default this should be true, unless this is called by an automated process.
 
-Returns
+### Returns
 - int $contact_id, the id of the newly created contact
 - WP_ERROR, in the case something went wrong.
 
