@@ -1,4 +1,3 @@
-# Contact Creation (WIP)
 **This page is a work in progress. The code is being made to follow this documentation**
 
 The function source code: [Create contact function](https://github.com/DiscipleTools/disciple-tools-theme/blob/7ae12b653c62e995af71c15c64b65888d8e0f4d2/dt-contacts/contacts.php#L114)
