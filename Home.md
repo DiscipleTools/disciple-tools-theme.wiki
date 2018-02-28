@@ -9,6 +9,19 @@ There needs to exist a simple, low-cost, highly distributable DRM that is tailor
 ### Platform
 We are building on the Wordpress platform because of its open-source availability, simplicity of installation, numerous low cost hosting options, multi-lingual support, substantial configurability and customization, giant development community and resources, native REST API, mobile readiness, and healthy market place for distributing themes and plugins.
 
-### Contents
-- [[API|Disciple-Tools-API]]
-- [[Terms, Variables, Functions|Terms-Variables-Functions]]
+
+### Contacts
+1. [[Create Contact|Create-Contact]]
+2. [[Update Contact]]
+3. [[Delete Contact]]
+4. [[Contact Fields Format]]
+
+### Groups
+1. [[Create Group|Create-Group]]
+2. [[Update Group]]
+3. [[Delete Group]]
+4. [[Group Fields Format]]
+
+### Fields
+
+- [[Adding fields]]
