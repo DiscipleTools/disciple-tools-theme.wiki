@@ -100,6 +100,6 @@ function dt_add_section( $section ){
 ```
 
 ### End result
-
+![End result](https://github.com/DiscipleTools/disciple-tools-theme/blob/master/dt-assets/images/wiki/new_section_example.png)
 
 
