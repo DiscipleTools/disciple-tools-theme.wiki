@@ -23,6 +23,22 @@ fields = [
 ]
 ```
 
+### multi_selecet
+Field examples:
+  - sources
+ 
+```
+$fields = [
+  "sources" => [
+    "values" => [ 
+      [ "value" => "web" ],  //add new, or make sure it exists
+      [ "value" => "phone", "delete" => true ] //remove existng
+    ],
+    "force_values" => false // true will set source to the values entries. removing all others
+  ]
+]
+```
+
 ### Contact Fields
 - contact_phone
 - contact_email
