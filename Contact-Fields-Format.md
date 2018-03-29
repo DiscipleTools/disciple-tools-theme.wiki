@@ -19,7 +19,7 @@ The options for each of these can be found in the [Contact Post Type page](https
 The key is used to set save the field instead of the value.
 ```
 fields = [
-   "overall_status" => "established"
+   "overall_status" => "active"
 ]
 ```
 
@@ -141,7 +141,7 @@ $fields = [
 ```
 $fields = [
   "title" => "Bob",
-  "overall_status" => "established",
+  "overall_status" => "active",
   "contact_phone" => [
     ["value" => "43 42 45 43"],
     ["value" => "94 39 29 39"]
