@@ -1,9 +1,12 @@
 Here is how you can modify fields like the seeker_path and the milestones.
 We do want to encourage you to closely examine the default options. We might be already tracking what you want to add in a different way, or named differently.
 
-If you want to add a new field or set of options have a look at this page. [[Adding Fields]]
+If you want to add a new field or set of options have a look at this page: [[Adding Fields]]
 
 ```
+   add_filter( "dt_custom_fields_settings", "dt_custom_fields", 1, 2 );
+
+
    function dt_custom_fields( array $fields, string $post_type = "" ){
         if ( $post_type === "contacts" ) {
             //add the baptized milestone
@@ -24,5 +27,6 @@ If you want to add a new field or set of options have a look at this page. [[Add
                 $fields["seeker_path"]["default"]['coaching'] = __( 'Being Coached' );
             }
         }
+        return $fields;
     }
 ```
