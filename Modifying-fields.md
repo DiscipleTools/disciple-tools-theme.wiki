@@ -1,7 +1,7 @@
 Here is how you can modify fields like the seeker_path and the milestones.
 We do want to encourage you to closely examine the default options. We might be already tracking what you want to add in a different way, or named differently.
 
-If you want to add a new field or set of options have a look at this page. [Adding Fields]
+If you want to add a new field or set of options have a look at this page. [[Adding Fields]]
 
 ```
    function dt_custom_fields( array $fields, string $post_type = "" ){
