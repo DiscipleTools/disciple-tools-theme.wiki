@@ -18,6 +18,7 @@
 ### Fields
 
 - [[Adding fields]]
+- [[Modifying fields]]
 
 ### Plugin Creating
 - [[Want to build your own feature?]]
