@@ -23,7 +23,7 @@ fields = [
 ]
 ```
 
-### multi_selecet
+### multi_select
 Field examples:
   - sources
  
