@@ -23,7 +23,7 @@ PHP Example
 ```
 function create_contact( $fields ) {
   $token = "token from the Site to Site link";
-  $site_key = md5($token . "example.disciple.tools" + "example.com");
+  $site_key = md5($token . "example.disciple.tools" . "example.com");
   $transfer_token = md5($site_key . date('Y-m-dH'));
 
   $url = 'https://example.disciple.tools/wp-json/dt/v1/dt-public/contact/create';
@@ -53,7 +53,7 @@ Wordpress Example
 ```
 function create_contact( $fields ){
   $token = "token from the Site to Site link"
-  $site_key = md5( $token . "example.disciple.tools" + "example.com" );
+  $site_key = md5( $token . "example.disciple.tools" . "example.com" );
   $transfer_token = md5( $site_key . current_time( 'Y-m-dH', 1 ) );
   $args = [
     'method' => 'POST',
