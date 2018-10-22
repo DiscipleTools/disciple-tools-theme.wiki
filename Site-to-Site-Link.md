@@ -37,7 +37,6 @@ function create_contact( $fields ) {
     CURLOPT_RETURNTRANSFER => true,
     CURLOPT_CUSTOMREQUEST => 'POST',
     CURLOPT_POSTFIELDS => json_encode($args),
-    CURLOPT_SSL_VERIFYPEER => false,
     CURLOPT_HTTPHEADER => array(
       "Content-Type: application/json",
       "cache-control: no-cache"
