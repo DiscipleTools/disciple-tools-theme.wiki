@@ -1,0 +1,59 @@
+To authenticate with D.T from another server.
+
+### Creating the token
+Go to the wp-admin. Open Site Links in the menu on the left.
+
+Add the DT site for the Site 1 field.
+
+In the site 2 field add the connecting domain.
+
+Both domains need to be HTTPS. You can disable this for local testing by commenting this out [here](https://github.com/DiscipleTools/disciple-tools-theme/blob/683924b5d417a9d901e78cfb609d1c126972c459/dt-core/admin/site-link-post-type.php#L204).
+
+
+Connection type: we are building this option. This is used to limit the permissions of the API token.
+
+Since you are not connecting to another D.T instance, unde DT Site choose 'No, connection for a non-Disciple Tools system.'.
+
+
+### Remote authentication
+Using the token from another server to authenticate with D.T
+
+PHP Example
+```
+function create_contact( $fields ){
+  $token = "token from the Site to Site link"
+  $site_key = md5( $token . "example.disciple.tools" + "example.com" );
+  $transfer_token = md5( $site_key . current_time( 'Y-m-dH', 1 ) );
+  $args = [
+    'method' => 'POST',
+    'body' => [
+      'transfer_token' => $transfer_token,
+      'fields' => $fields
+    ]
+  ];
+  return wp_remote_post( 'https://example.disciple.tools/wp-json/dt/v1/dt-public/contact/create', $args );
+}
+```
+
+Node example
+```
+import moment from 'moment'
+import request from "request-promise"
+let CryptoJS = require('crypto-js')
+
+create_contact = (fields)=>{
+  let token = "token from the Site to Site link"
+  let key =  CryptoJS.MD5(token + "example.disciple.tools" + "example.com")
+  let date = moment().utc().format("Y-MM-DDHH")
+  let transfer_token = CryptoJS.MD5(key + date).toString()
+
+  let options = {
+    method: "POST",
+    uri: 'https://example.disciple.tools/wp-json/dt/v1/dt-public/contact/create',
+    body: { fields: fields, transfer_token: transfer_token},
+    json: true
+  }
+
+  return request(options)
+}
+```
