@@ -18,7 +18,38 @@ Since you are not connecting to another D.T instance, under **DT Site** choose '
 ### Remote authentication
 We'll use the token and the 2 domains we just defined to authenticate with D.T form another server.
 
+
 PHP Example
+```
+function create_contact( $fields ) {
+  $token = "token from the Site to Site link";
+  $site_key = md5($token . "example.disciple.tools" + "example.com");
+  $transfer_token = md5($site_key . date('Y-m-dH'));
+
+  $url = 'https://example.disciple.tools/wp-json/dt/v1/dt-public/contact/create';
+  $args = [
+    'transfer_token' => $transfer_token, 
+    'fields' => $fields
+  ];
+  $req = curl_init();
+  curl_setopt_array($req, array(
+    CURLOPT_URL => $url,
+    CURLOPT_RETURNTRANSFER => true,
+    CURLOPT_CUSTOMREQUEST => 'POST',
+    CURLOPT_POSTFIELDS => json_encode($args),
+    CURLOPT_SSL_VERIFYPEER => false,
+    CURLOPT_HTTPHEADER => array(
+      "Content-Type: application/json",
+      "cache-control: no-cache"
+    ),
+  ));
+
+  $response = curl_exec($req);
+  return json_decode($response);
+}
+```
+
+Wordpress Example
 ```
 function create_contact( $fields ){
   $token = "token from the Site to Site link"
