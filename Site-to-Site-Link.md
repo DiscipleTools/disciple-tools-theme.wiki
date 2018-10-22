@@ -1,18 +1,18 @@
 To authenticate with D.T from another server.
 
 ### Creating the token
-Go to the wp-admin. Open Site Links in the menu on the left.
+Go to the wp-admin. Open **Site Links** in the menu on the left.
+Click the **Add New** button.
 
-Add the DT site for the Site 1 field.
+In **Site 1** add the D.T domain. Example: example.disciple.tools
 
-In the site 2 field add the connecting domain.
+In **Site 2** add the remote server's. Example: example.com
 
-Both domains need to be HTTPS. You can disable this for local testing by commenting this out [here](https://github.com/DiscipleTools/disciple-tools-theme/blob/683924b5d417a9d901e78cfb609d1c126972c459/dt-core/admin/site-link-post-type.php#L204).
+note: both domains need to be HTTPS. You can disable this for local testing by commenting this out [here](https://github.com/DiscipleTools/disciple-tools-theme/blob/683924b5d417a9d901e78cfb609d1c126972c459/dt-core/admin/site-link-post-type.php#L204).
 
+**Connection type**: we are building this option. This is used to limit the permissions of the API token.
 
-Connection type: we are building this option. This is used to limit the permissions of the API token.
-
-Since you are not connecting to another D.T instance, unde DT Site choose 'No, connection for a non-Disciple Tools system.'.
+Since you are not connecting to another D.T instance, under **DT Site** choose 'No, connection for a non-Disciple Tools system.'.
 
 
 ### Remote authentication
