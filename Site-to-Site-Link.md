@@ -16,7 +16,7 @@ Since you are not connecting to another D.T instance, under **DT Site** choose '
 
 
 ### Remote authentication
-Using the token from another server to authenticate with D.T
+We'll use the token and the 2 domains we just defined to authenticate with D.T form another server.
 
 PHP Example
 ```
