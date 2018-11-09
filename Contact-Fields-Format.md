@@ -10,6 +10,18 @@ fields = [
 ]
 ```
 
+### boolean
+Field examples:
+  - update_required
+  - accepted
+
+
+```
+fields = [
+   "update_required" => true
+]
+```
+
 ### key_select
 Field examples:
   - overall_status
