@@ -10,7 +10,7 @@ In **Site 2** add the remote server's. Example: example.com
 
 note: both domains need to be HTTPS. You can disable this for local testing by commenting this out [here](https://github.com/DiscipleTools/disciple-tools-theme/blob/683924b5d417a9d901e78cfb609d1c126972c459/dt-core/admin/site-link-post-type.php#L204).
 
-**Connection type**: we are building this option. This is used to limit the permissions of the API token.
+**Connection type**: You will create a connection type and associate permissions to it. See below.
 
 Since you are not connecting to another D.T instance, under **DT Site** choose 'No, connection for a non-Disciple Tools system.'.
 
@@ -18,6 +18,7 @@ Since you are not connecting to another D.T instance, under **DT Site** choose '
 ### Remote authentication
 We'll use the token and the 2 domains we just defined to authenticate with D.T form another server.
 
+Here are example for creating a contact. Note we are not using the endpoints that include "dt_public" in the url. Those most likely will not work.
 
 PHP Example
 ```
@@ -26,9 +27,8 @@ function create_contact( $fields ) {
   $site_key = md5($token . "example.disciple.tools" . "example.com");
   $transfer_token = md5($site_key . date('Y-m-dH'));
 
-  $url = 'https://example.disciple.tools/wp-json/dt/v1/dt-public/contact/create';
+  $url = 'https://example.disciple.tools/wp-json/dt/v1/contact/create';
   $args = [
-    'transfer_token' => $transfer_token, 
     'fields' => $fields
   ];
   $req = curl_init();
@@ -39,7 +39,8 @@ function create_contact( $fields ) {
     CURLOPT_POSTFIELDS => json_encode($args),
     CURLOPT_HTTPHEADER => array(
       "Content-Type: application/json",
-      "cache-control: no-cache"
+      "cache-control: no-cache",
+      "Authorization: Bearer " . $transfer_token
     ),
   ));
 
@@ -57,11 +58,13 @@ function create_contact( $fields ){
   $args = [
     'method' => 'POST',
     'body' => [
-      'transfer_token' => $transfer_token,
       'fields' => $fields
-    ]
+    ],
+    'headers' => [
+        'Authorization' => 'Bearer ' . $transfer_token,
+    ],
   ];
-  return wp_remote_post( 'https://example.disciple.tools/wp-json/dt/v1/dt-public/contact/create', $args );
+  return wp_remote_post( 'https://example.disciple.tools/wp-json/dt/v1/contact/create', $args );
 }
 ```
 
@@ -79,11 +82,35 @@ create_contact = (fields)=>{
 
   let options = {
     method: "POST",
-    uri: 'https://example.disciple.tools/wp-json/dt/v1/dt-public/contact/create',
+    uri: 'https://example.disciple.tools/wp-json/dt/v1/contact/create',
     body: { fields: fields, transfer_token: transfer_token},
     json: true
   }
 
   return request(options)
+}
+```
+
+## Connection Types
+
+Here is how you add a connection type and the right permissions from you D.T plugin.
+
+For a list of permissions see [[Permissions]]. In the `site_link_capabilities` function you can add your own permission that you use later on in your plugin.
+
+```
+add_filter( 'site_link_type', 'site_link_type', 10, 1 );
+add_filter( 'site_link_type_capabilities', 'site_link_capabilities', 10, 1 );
+
+function site_link_type( $types ){
+    if ( !isset( $types["connection_to_system_x"] ) ){
+        $types["connection_to_system_x"] = "Connection to System X";
+    }
+    return $types;
+}
+function site_link_capabilities( $args ){
+    if ( $args['connection_type'] === "connection_to_system_x" ){
+         $args['capabilities'][] = 'view_x_metrics';
+    }
+    return $args;
 }
 ```
