@@ -28,15 +28,12 @@ function create_contact( $fields ) {
   $transfer_token = md5($site_key . date('Y-m-dH'));
 
   $url = 'https://example.disciple.tools/wp-json/dt/v1/contact/create';
-  $args = [
-    'fields' => $fields
-  ];
   $req = curl_init();
   curl_setopt_array($req, array(
     CURLOPT_URL => $url,
     CURLOPT_RETURNTRANSFER => true,
     CURLOPT_CUSTOMREQUEST => 'POST',
-    CURLOPT_POSTFIELDS => json_encode($args),
+    CURLOPT_POSTFIELDS => json_encode($fields),
     CURLOPT_HTTPHEADER => array(
       "Content-Type: application/json",
       "cache-control: no-cache",
@@ -57,9 +54,7 @@ function create_contact( $fields ){
   $transfer_token = md5( $site_key . current_time( 'Y-m-dH', 1 ) );
   $args = [
     'method' => 'POST',
-    'body' => [
-      'fields' => $fields
-    ],
+    'body' => $fields,
     'headers' => [
         'Authorization' => 'Bearer ' . $transfer_token,
     ],
@@ -83,7 +78,7 @@ create_contact = (fields)=>{
   let options = {
     method: "POST",
     uri: 'https://example.disciple.tools/wp-json/dt/v1/contact/create',
-    body: { fields: fields },
+    body: fields
     auth: {
         'bearer': transfer_token
     },
