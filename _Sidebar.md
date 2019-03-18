@@ -3,26 +3,49 @@
 
 ### Rest API
 1. [[Introduction]]  
+2. [[Authentication]]
+3. [[Rest API in Wordpress]]
 2. [[Site-to-Site-Link]]
 3. [[Permissions]]
 
+
 ### Contacts
-1. [[Create Contact|Create-Contact]]
-2. [[Update Contact]]
-3. [[Delete Contact]]
-4. [[Contact Fields Format]]
+- [[Get Contact]]
+- [[Contact Fields Format]]
+- [[Create Contact|Create-Contact]]
+- [[Update Contact]]
+- [[Delete Contact]]
+- [[Get Contacts Compact]]
+- [[Get Contacts List]]
+- [[Accept Contact]]
+- [[Multiselect options]]
+- [[Revert Activity]]
+
 
 ### Groups
-1. [[Create Group|Create-Group]]
-2. [[Update Group]]
-3. [[Delete Group]]
-4. [[Group Fields Format]]
+- [[Get Group]]
+- [[Group Fields Format]]
+- [[Create Group|Create-Group]]
+- [[Update Group]]
+- [[Delete Group]]
+- [[Get Groups Compact]]
+- [[Get Groups List]]
+
 
 ## Comments
-1. [[Post Comment]]
-2. [[Update Comment]]
-3. [[Delete Comment]]
-4. [[Get Comments]]
+- [[Post Comment]]
+- [[Update Comment]]
+- [[Delete Comment]]
+- [[Get Comments]]
+
+## Activity
+- [[Get Activity]]
+- [[Get All Activity]]
+
+## Sharing
+- [[Get Shares]]
+- [[Share With]]
+- [[Unshare With]]
 
 ### Fields
 
