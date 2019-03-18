@@ -18,6 +18,12 @@
 3. [[Delete Group]]
 4. [[Group Fields Format]]
 
+## Comments
+1. [[Post Comment]]
+2. [[Update Comment]]
+3. [[Delete Comment]]
+4. [[Get Comments]]
+
 ### Fields
 
 - [[Adding fields]]
