@@ -47,7 +47,7 @@
 - [[Share With]]
 - [[Unshare With]]
 
-## Tiles Fields
+## Tiles and Fields
 - [[Adding Fields and Tiles|Adding-fields]]
 - [[Modifying Fields]]
 
