@@ -47,10 +47,24 @@
 - [[Share With]]
 - [[Unshare With]]
 
-### Fields
+## Tiles Fields
+- [[Adding Fields and Tiles|Adding-fields]]
+- [[Modifying Fields]]
 
-- [[Adding fields]]
-- [[Modifying fields]]
+## Locations
+- [[Get Locations Compact]]
+- [[Get Locations List]]
+
+## People Groups
+- [[Get People Groups Compact]]
+
+## Users
+- [[Get Users Compact]]
+- [[Get User's Contact]]
+- [[Create User]]
+- [[Change Password]]
+- [[Update Profile]]
+
 
 ### Plugin Creating
 - [[Want to build your own feature?]]
