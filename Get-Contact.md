@@ -1,5 +1,5 @@
 
-`POST` https://example.com/wp-json/dt/v1/contact/{contact_id}/
+`GET` https://example.com/wp-json/dt/v1/contact/{contact_id}/
 
 Replace `example.com` with your domain
 Replace `{contact_id}` with the ID of the contact.
