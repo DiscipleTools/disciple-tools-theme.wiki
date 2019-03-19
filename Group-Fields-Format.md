@@ -35,6 +35,22 @@ fields = [
 ]
 ```
 
+### multi_select
+Field examples:
+  - health_metrics
+ 
+```
+$fields = [
+  "health_metrics" => [
+    "values" => [ 
+      [ "value" => "church_baptism" ],  //add new, or make sure it exists
+      [ "value" => "church_bible", "delete" => true ] //remove existing
+    ],
+    "force_values" => false // true will set source to the values entries. removing all others
+  ]
+]
+```
+
 ### Contact Fields
 - contact_address
 
