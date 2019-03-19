@@ -38,6 +38,8 @@ fields = [
 ### multi_select
 Field examples:
   - sources
+  - tags
+  - milestones
  
 ```
 $fields = [
