@@ -49,7 +49,7 @@ Replace `{contact_id}` with the ID of the contact.
 ```
 - **date fields**
 ```
-"field_key: {
+"field_key": {
     timestamp: "1552953600",  //unix timestamp and the date
     formatted: "March 19, 2019" // date formatted base on selected date format in WP settings
 }
