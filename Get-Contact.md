@@ -55,6 +55,7 @@ Replace `{contact_id}` with the ID of the contact.
 }
 ```
 - comments 
+    see https://github.com/DiscipleTools/disciple-tools-theme/wiki/Get-Comments
 
 ## Return Example
 ```
