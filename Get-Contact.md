@@ -1,22 +1,25 @@
-## Post a comment for a contact or a group.
 
 `POST` https://example.com/wp-json/dt/v1/contact/{contact_id}/
 
 Replace `example.com` with your domain
 Replace `{contact_id}` with the ID of the contact.
 
-**Parameters**
+## Parameters
 - none
 
-**Returns**
+## Returns
 
 (json object): the contact. Each field type will show in a different way:
-- **text**
+- **"ID"**
+- **"title"**:"Jonh Doe",
+- **"created_date"**:"2018-06-05 16:07:16",
+- **"last_modified"**:"1552987784",  //date the contact has last been modifield
+- **text fields**
 
 ```
 "field_key": "text"
 ```
-- **multi_select**
+- **multi_select fields**
 ```
 "field_key": [ 
     "option_key", 
@@ -24,14 +27,14 @@ Replace `{contact_id}` with the ID of the contact.
     ... 
 ]
 ```
-- **key_select**
+- **key_select fields**
 ```
 "field_key": {
    "key":"option_key",
    "label":"option_label"
 },
 ```
-- **connections**
+- **connection fields**
 ```
 "field_key": [ 
    { 
@@ -44,8 +47,16 @@ Replace `{contact_id}` with the ID of the contact.
    ...
 ]
 ```
+- **date fields**
+```
+"field_key: {
+    timestamp: "1552953600",  //unix timestamp and the date
+    formatted: "March 19, 2019" // date formatted base on selected date format in WP settings
+}
+```
+- comments 
 
-**Return Example**
+## Return Example
 ```
 {
 "ID":72,
@@ -88,6 +99,7 @@ Replace `{contact_id}` with the ID of the contact.
     "milestone_reading_bible"
 ],
 "baptism_generation":"0",
+"baptism_date": {timestamp: "1552953600", formatted: "March 19, 2019"}
 "comments":[
   {"comment_ID":"116","comment_post_ID":"72","comment_author":"David Smith","comment_author_email":"marketer2@disciple.tools1.com","comment_author_url":"","comment_author_IP":"162.243.29.229","comment_date":"2018-06-05 16:07:16","comment_date_gmt":"2018-06-05 16:07:16","comment_content":"Wants a Book mailed. ","comment_karma":"0","comment_approved":"1","comment_type":"comment","comment_parent":"0","user_id":"6"}
 ]
