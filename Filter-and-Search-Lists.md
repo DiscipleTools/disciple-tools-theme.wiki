@@ -1,13 +1,13 @@
 ## Get a list of contacts or groups, with filtering and sorting parameters
 
-### Endpoint
+## Endpoint
 
 `GET` https://example.com/wp-json/dt/v1/{contacts||groups}/search
 
 * Replace `example.com` with your domain
 * Replace `{contacts||groups}` with either `contacts` or `groups`
 
-### Parameters
+## Parameters
 
 **sort** (string)
 * Options:
@@ -133,6 +133,29 @@ let searchParameters = {
 }
 ```
 
+### Search Parameters
+**text** (string) searches contact or group names/titles and contact information (email, phone etc)
+
+Example:
+```
+// search for "Bob"
+let searchParameters = {
+  text: "Bob"
+}
+```
+
+### Paging Parameters
+**offset** (integer) the number of records to skip. Each page will contain a maximum of 100 records 
+
+Example:
+```
+// get second page of records 100
+let searchParameters = {
+  offset: 100
+}
+```
+
+
 # Bringing it all together
 After building the filter parameters, we need to transform the searchParameters object in the query parameters string. The query string needs to be the same format that jQuery.param() outputs. See [here](https://stackoverflow.com/questions/22582795/jquery-param-alternative-for-javascript) for a plain js alternative
 
@@ -150,5 +173,24 @@ let queryParametersString = jQuery.param(searchParameters)
 
 //query away with:
 let queryString = `https://example.com/wp-json/dt/v1/contacts/search?${queryParametersString}`;
+```
 
+## Returns
+```
+//for contacts
+{
+  contacts: [
+   { ... contact1 ... },
+   { ... contact2 ... }
+  ], 
+  total: 339 // the total number of contacts available to page (see offset)
+}
+//for groups
+{
+  groups: [
+   { ... group1 ... },
+   { ... group2 ... }
+  ], 
+  total: 34 // the total number of groups available to page (see offset)
+}
 ```
