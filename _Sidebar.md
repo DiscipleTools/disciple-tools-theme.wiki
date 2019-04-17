@@ -16,7 +16,7 @@
 - [[Update Contact]]
 - [[Delete Contact]]
 - [[Get Contacts Compact]]
-- [[Get Contacts List]]
+- [[Filter and Search Contacts List|Filter-and-Search-Lists]]
 - [[Accept Contact]]
 - [[Multiselect options]]
 - [[Revert Activity]]
@@ -29,7 +29,7 @@
 - [[Update Group]]
 - [[Delete Group]]
 - [[Get Groups Compact]]
-- [[Get Groups List]]
+- [[Filter and Search Groups List|Filter-and-Search-Lists]]
 
 
 ## Comments
