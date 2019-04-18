@@ -20,6 +20,7 @@
 - [[Accept Contact]]
 - [[Multiselect options]]
 - [[Revert Activity]]
+- [[Contacts Settings]]
 
 
 ### Groups
@@ -30,7 +31,7 @@
 - [[Delete Group]]
 - [[Get Groups Compact]]
 - [[Filter and Search Groups List|Filter-and-Search-Lists]]
-
+- [[Groups Settings]]
 
 ## Comments
 - [[Post Comment]]
