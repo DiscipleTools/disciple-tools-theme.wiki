@@ -8,6 +8,7 @@ Replace `{contact_id||group_id}` with the ID of the contact or group.
 
 **Parameters**
 - **comment** (string) the body of the comment. 
+- **date** (string) optional. format "Y-m-d H:i:s"
 
 **Returns**
 * **comment_id** (int). The ID of the newly created comment
