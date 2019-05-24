@@ -3,7 +3,7 @@
 
 ### Rest API
 1. [[Introduction]]  
-2. [[Authentication]]
+2. [[JWT Authentication|JWT-Authentication-for-the-mobile-app]]
 3. [[Rest API in Wordpress]]
 2. [[Site-to-Site-Link]]
 3. [[Permissions]]
