@@ -153,7 +153,7 @@ $fields = [
   ],
   "start_date" => "2017-11-34",
 ]
-Disciple_Tools_Groupss::create_group( $fields, true )
+Disciple_Tools_Groups::create_group( $fields, true )
 
 ```
 ## JavaScript example with REST
