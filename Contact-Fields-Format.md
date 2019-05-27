@@ -123,6 +123,7 @@ $fields = [
 - coaching 
 - coached_by
 - subassigned
+- relation
 
 Let's say our contact is connected to locations with IDs 1, 3 and 43.
 This example will add the location with ID 1 and will remove the location with ID 43. The contact will then be connected to locations 1 and 3
