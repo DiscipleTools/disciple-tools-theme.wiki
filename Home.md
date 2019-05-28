@@ -1,6 +1,6 @@
-#Developer Documentation
+# Developer Documentation
 
-### Developing
+### Intro
 * [[Contribution-Guidelines]]
 * Getting started with a plugin
 * Adding a metrics menu
