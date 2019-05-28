@@ -5,7 +5,7 @@ This page covers endpoints available for all post types like
 
 ### Endpoints
 
-CRUD
+CRU~~D~~
 * [[Create post]]: POST /post-type
 * [[Get post]]: GET /post-type/id
 * [[Update post]]: POST /post-type/id
