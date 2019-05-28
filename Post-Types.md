@@ -15,10 +15,10 @@ List
 * [[List posts for typeaheads|list-posts-compact]]: GET /post-type/compact
 
 Comments
-* Get comment: GET /post-type/id/comments
-* Create comment: POST/post-type/id/comments
-* Update comment: POST /post-type/id/comments/id
-* Delete comment: DELETE /post-type/id/comments/id
+* [[Get comment|Post-Comments]]: GET /post-type/id/comments
+* [[Create comment|Post-Comments]]: POST/post-type/id/comments
+* [[Update comment|Post-Comments]]: POST /post-type/id/comments/id
+* [[Delete comment|Post-Comments]]: DELETE /post-type/id/comments/id
 
 Activity
 * Get all activity: GET /post-type/id/activity
