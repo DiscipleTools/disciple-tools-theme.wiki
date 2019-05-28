@@ -6,6 +6,7 @@ Requires permission: `access_{post_type}`
 - `s` (string): the string to filter the list to.  Or the id of the target record
 
 ### Returns
+```
 {
   posts: [
    {
@@ -15,6 +16,6 @@ Requires permission: `access_{post_type}`
      status: active //the overall status, only if the record is a contact
    { ... post2 ... }
   ], 
-  total: 339 // the total number of contacts available to page (see offset)
+  total: 339 // the total number of posts available to page (see offset)
 }
 ```
