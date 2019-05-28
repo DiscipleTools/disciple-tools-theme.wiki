@@ -1,4 +1,3 @@
-# Create Post
 `POST` https://example.com/wp-json/dt/v2/{post_type}/
 
 Requires permission: `create_{post_type}`
