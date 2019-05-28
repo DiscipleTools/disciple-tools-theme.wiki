@@ -6,13 +6,13 @@ This page covers endpoints available for all post types like
 ### Endpoints
 
 CRUD
-* [Create post](#create-post): POST /post-type
-* [Get post](#get-post): GET /post-type/id
-* [Update post](#update-post): POST /post-type/id
+* [[Create post]]: POST /post-type
+* [[Get post]]: GET /post-type/id
+* [[Update post]]: POST /post-type/id
 
 List
-* [List posts](#list-posts): GET /post-type
-* [List posts for typeaheads](#list-posts-compact): GET /post-type/compact
+* [[List posts]]: GET /post-type
+* [[List posts for typeaheads|list-posts-compact]]: GET /post-type/compact
 
 Comments
 * Get comment: GET /post-type/id/comments
