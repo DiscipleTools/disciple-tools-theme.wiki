@@ -48,3 +48,49 @@ Requires permission: `access_{post_type}`
     formatted: "March 19, 2019" // date formatted base on selected date format in WP settings
 }
 ```
+
+## Return Example
+```
+{
+"ID":72,
+"title":"Mojiz Chra\u00efbi",
+"created_date":"2018-06-05 16:07:16",
+"last_modified":"1552987784",
+geonames":[
+    {"id":123456,"label":"World"}
+],
+"groups":[
+    {"ID":83,"post_type":"groups","post_date_gmt":"2018-07-02 15:05:53","post_date":"2018-07-02 15:05:53","post_title":"Local Christian Church"}
+],
+"people_groups":[],
+"baptized":[
+    {"ID":105,"post_type":"contacts","post_date_gmt":"2018-07-17 14:54:35","post_date":"2018-07-17 14:54:35","post_title":"Jessica Blue"}
+],
+"baptized_by":[],
+"coaching":[],
+"coached_by":[],
+"subassigned":[],
+"relation":[],
+"seeker_path":{"key":"none","label":"Contact Attempt Needed"},
+
+"type":{"key":"media","label":"Media"},
+"assigned_to":{"id":"8","type":"user","display":"Anthony Palacio (multiplier)","assigned-to":"user-8"},
+"overall_status":{"key":"assigned","label":"Waiting to be accepted"},
+"contact_phone":[
+    {"verified":false,"value":"555-5555","key":"contact_phone_ca2"}
+],
+"contact_email":[
+    {"verified":false,"value":"","key":"contact_email_313"}
+],
+"sources":["facebook"],
+"accepted":false,
+"gender":{"key":"male","label":"Male"},
+"age":{"key":"<19","label":"Under 18 years old"},
+"milestones":[
+    "milestone_has_bible",
+    "milestone_can_share",
+    "milestone_reading_bible"
+],
+"baptism_generation":"0",
+"baptism_date": {timestamp: "1552953600", formatted: "March 19, 2019"}
+}
