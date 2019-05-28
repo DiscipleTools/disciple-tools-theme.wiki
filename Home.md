@@ -11,7 +11,7 @@
 * [[Permissions]]
 
 ### Rest API
-* Posts: Contacts, groups, etc
+* [[Posts: Contacts, groups, etc|Post-Types]]
 * Locations
 * Users
 
