@@ -39,6 +39,7 @@ Requires permission: `create_{post_type}`
 
 ### Parameters:
 Body params: See [Fields Format](#fields-format)
+
 Query params: add `?silent=true` to disable notifications
 
 
@@ -109,6 +110,7 @@ Requires permission: `update_any_{post_type}` or the record to be shared with th
 
 ### Parameters 
 Body params: See [Fields Format](#fields-format)
+
 Query params: add `?silent=true` to disable notifications
 
 ### Returns
