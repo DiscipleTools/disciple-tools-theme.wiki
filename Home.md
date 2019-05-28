@@ -18,7 +18,8 @@
 ### D.T Customization
 * [[Adding Fields and Tiles|Adding-fields]]
 * [[Modifying Fields]]
-* Hooks
+* [[Hooks]]
+* [[Custom post types]]
 
 
 Contact us if you would like to contribute to this documentation. 
