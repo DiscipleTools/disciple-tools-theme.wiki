@@ -2,7 +2,7 @@
 
 Requires permission: `access_{post_type}`
 
-## Returns
+### Returns
 (json object): the contact. Each field type will show in a different way:
 - **"ID"**
 - **"title"**:"Jonh Doe",
