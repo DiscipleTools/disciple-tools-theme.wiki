@@ -16,6 +16,6 @@ Requires permission: `access_{post_type}`
      status: active //the overall status, only if the record is a contact
    { ... post2 ... }
   ], 
-  total: 339 // the total number of posts available to page (see offset)
+  total: 339 // the total number of posts matching the search
 }
 ```
