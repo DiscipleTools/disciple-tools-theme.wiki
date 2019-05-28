@@ -1,29 +1,95 @@
-Contacts and groups are post types.
-Here are the endpoints available for all post types.
+This page covers endpoints available for all post types like 
+* contacts
+* groups
+* custom post types. Click [[here|Custom post types]] for more information.
 
-[Go to Real Cool Heading section](#contact-fields-format)
+### Endpoints
 
-POST /post-type  create
-GET /post-type list
-GET /post-type/compact  list c
+CRUD
+* [Create post](#create-post): POST /post-type
+* [Get post](#get-post): GET /post-type/id
+* [Update post](#update-post): POST /post-type/id
 
-GET /post-type/id  get
-POST /post-type/id udpate
+List
+* [List posts](#list-posts): GET /post-type
+* [List posts for typeaheads](#list-posts-compact): GET /post-type/compact
 
-GET /post-type/id/comments  list
-POST /post-type/id/comments  create
-POST /post-type/id/comments/id update
-DELETE /post-type/id/comments/id delete
+Comments
+* Get comment: GET /post-type/id/comments
+* Create comment: POST/post-type/id/comments
+* Update comment: POST /post-type/id/comments/id
+* Delete comment: DELETE /post-type/id/comments/id
 
-GET /post-type/id/activity
-GET /post-type/id/activity/id
+Activity
+* Get all activity: GET /post-type/id/activity
+* Get one activity: GET /post-type/id/activity/id
 
-GET /post-type/id/shares
-POST /post-type/id/shares
-DELETE /post-type/id/shares
+Shares
+* Get shares: GET /post-type/id/shares
+* Add shares: POST /post-type/id/shares
+* Remove shares: DELETE /post-type/id/shares
 
-GET /post-type/id/follow
 
+# Create Post
+`POST` https://example.com/wp-json/dt/v2/{post_type}/
+
+Requires permission: `create_{post_type}`
+
+## Returns
+
+(json object): the contact. Each field type will show in a different way:
+- **"ID"**
+- **"title"**:"Jonh Doe",
+- **"created_date"**:"2018-06-05 16:07:16",
+- **"last_modified"**:"1552987784",  //date the contact has last been modifield
+- **text fields**
+
+```
+"field_key": "text"
+```
+- **multi_select fields**
+```
+"field_key": [ 
+    "option_key", 
+    "option_key",
+    ... 
+]
+```
+- **key_select fields**
+```
+"field_key": {
+   "key":"option_key",
+   "label":"option_label"
+},
+```
+- **connection fields**
+```
+"field_key": [ 
+   { 
+       "ID":{post_id},
+       "post_type":"{post_type}",
+       "post_date_gmt":"2018-05-29 13:12:01",
+       "post_date":"2018-05-29 13:12:01",
+       "post_title":"{post_title}"
+   },
+   ...
+]
+```
+- **date fields**
+```
+"field_key": {
+    timestamp: "1552953600",  //unix timestamp and the date
+    formatted: "March 19, 2019" // date formatted base on selected date format in WP settings
+}
+```
+
+# Get Post
+`GET` https://example.com/wp-json/dt/v2/{post_type}/{post_id}/
+
+Requires permission: `access_{post_type}`
+
+## Returns
+See [Create post](#create-post)
 
 
 # Contact Fields Format
@@ -31,7 +97,8 @@ GET /post-type/id/follow
 Fields have different types. Each type will need it's own syntax.
 The list of fields will changed based on your install. For a list of available fields have a look at: [Contact Post Type page](https://github.com/DiscipleTools/disciple-tools-theme/blob/master/dt-contacts/contacts-post-type.php)
 
-### Text
+**Text**
+
 Field examples:
   - title
 ```  
