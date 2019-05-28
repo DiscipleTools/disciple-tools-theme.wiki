@@ -3,7 +3,7 @@
 Requires permission: `create_{post_type}`
 
 ### Parameters:
-Body params: See [[Post-Types-Fields-Format]]
+Body params: See [[Post Types Fields Format]]
 
 Query params: add `?silent=true` to disable notifications
 
