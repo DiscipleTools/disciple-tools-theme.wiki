@@ -28,3 +28,11 @@ Query params: add `?silent=true` to disable notifications
 
 ### Returns
 (object) The default wordpress comment. See https://codex.wordpress.org/Function_Reference/get_comment
+
+## Delete a comment
+
+`DELETE` https://example.com/wp-json/dt/v2/{post_type}/{post_id}/comments/{comment_id}
+
+
+### Returns
+(bool) true if the contact was deleted
