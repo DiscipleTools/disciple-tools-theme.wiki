@@ -3,7 +3,7 @@
 Requires permission: `update_any_{post_type}` or the record to be shared with the user.
 
 ### Parameters 
-Body params: See [[Post-Types-Fields-Format]]
+Body params: See [[Post Types Fields Format]]
 
 Query params: add `?silent=true` to disable notifications
 
