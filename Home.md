@@ -1,5 +1,10 @@
-This documentation covers
-###  [[Contribution-Guidelines]]
+#Developer Documentation
+
+### Developing
+* [[Contribution-Guidelines]]
+* Getting started with a plugin
+* Adding a metrics menu
+
 ### Authentication
 * [[JWT Authentication|JWT-Authentication-for-the-mobile-app]]
 * [[Site-to-Site-Link]]
