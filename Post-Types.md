@@ -30,13 +30,29 @@ Shares
 * Remove shares: DELETE /post-type/id/shares
 
 
+***
+
 # Create Post
 `POST` https://example.com/wp-json/dt/v2/{post_type}/
 
 Requires permission: `create_{post_type}`
 
-## Returns
+### Parameters:
+Body params: See [Fields Format](#fields-format)
+Query params: add `?silent=true` to disable notifications
 
+
+### Returns
+See [Get Post](#get-post)
+
+***
+
+# Get Post
+`GET` https://example.com/wp-json/dt/v2/{post_type}/{post_id}/
+
+Requires permission: `access_{post_type}`
+
+## Returns
 (json object): the contact. Each field type will show in a different way:
 - **"ID"**
 - **"title"**:"Jonh Doe",
@@ -83,16 +99,29 @@ Requires permission: `create_{post_type}`
 }
 ```
 
-# Get Post
-`GET` https://example.com/wp-json/dt/v2/{post_type}/{post_id}/
 
-Requires permission: `access_{post_type}`
+***
 
-## Returns
-See [Create post](#create-post)
+# Update Post
+`Post` https://example.com/wp-json/dt/v2/{post_type}/{post_id}/
+
+Requires permission: `update_any_{post_type}` or the record to be shared with the user.
+
+### Parameters 
+Body params: See [Fields Format](#fields-format)
+Query params: add `?silent=true` to disable notifications
+
+### Returns
+See [Get Post](#get-post)
+
+***
+
+# List Posts
 
 
-# Contact Fields Format
+***
+
+# Fields Format
 
 Fields have different types. Each type will need it's own syntax.
 The list of fields will changed based on your install. For a list of available fields have a look at: [Contact Post Type page](https://github.com/DiscipleTools/disciple-tools-theme/blob/master/dt-contacts/contacts-post-type.php)
