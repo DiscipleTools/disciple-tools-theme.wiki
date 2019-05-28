@@ -14,6 +14,7 @@ Requires permission: `access_{post_type}`
      name: 'Bob',
      user: 432, //if the record corresponds to a user, only useful for contacts
      status: active //the overall status, only if the record is a contact
+   },
    { ... post2 ... }
   ], 
   total: 339 // the total number of posts matching the search
