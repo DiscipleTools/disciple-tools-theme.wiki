@@ -21,5 +21,3 @@
 * [[Hooks]]
 * [[Custom post types]]
 
-
-Contact us if you would like to contribute to this documentation. 
