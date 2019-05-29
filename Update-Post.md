@@ -1,4 +1,4 @@
-`Post` https://example.com/wp-json/dt/v2/{post_type}/{post_id}/
+`Post` https://example.com/wp-json/dt-posts/v2/{post_type}/{post_id}/
 
 Requires permission: `update_any_{post_type}` or the record to be shared with the user.
 
