@@ -2,7 +2,7 @@
 
 ### Intro
 * [[Contribution-Guidelines]]
-* Getting started with a plugin
+* Extending D.T functionality with a plugin
 * Adding a metrics menu
 
 ### Authentication
