@@ -21,8 +21,8 @@ Comments
 * [[Delete comment|Post-Comments]]: DELETE /wp-json/dt-posts/v2/{post-type}/{post_id}/comments/{comment_id}
 
 Activity
-* Get all activity: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/activity
-* Get one activity: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/activity/{activity_id}
+* [[Get all activity|Post-Activity]]: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/activity
+* [[Get one activity|Post-Activity]]: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/activity/{activity_id}
 
 Shares
 * Get shares: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/shares
