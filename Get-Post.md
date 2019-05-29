@@ -1,4 +1,4 @@
-`GET` https://example.com/wp-json/dt/v2/{post_type}/{post_id}/
+`GET` https://example.com/wp-json/dt-posts/v2/{post_type}/{post_id}/
 
 Requires permission: `access_{post_type}`
 
