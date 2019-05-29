@@ -2,7 +2,7 @@
 
 ## Endpoint
 
-`GET` https://example.com/wp-json/dt/v2/{post_type}/
+`GET` https://example.com/wp-json/dt-posts/v2/{post_type}/
 
 ## Parameters
 
