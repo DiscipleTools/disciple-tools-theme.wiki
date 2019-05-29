@@ -12,7 +12,7 @@
 
 ### Rest API
 * [[Posts: Contacts, groups, etc|Post-Types]]
-* Locations
+* [[Locations]]
 * Users
 
 ### D.T Customization
