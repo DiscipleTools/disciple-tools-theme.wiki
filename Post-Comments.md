@@ -1,6 +1,6 @@
 ## Get comments
 
-`Get` https://example.com/wp-json/dt/v2/{post_type}/{post_id}/comments
+`Get` https://example.com/wp-json/dt-posts/v2/{post_type}/{post_id}/comments
 
 ### Returns
 (array) An array of comments. For comment format see https://codex.wordpress.org/Function_Reference/get_comment
