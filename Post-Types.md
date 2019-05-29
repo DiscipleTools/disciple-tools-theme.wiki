@@ -25,9 +25,9 @@ Activity
 * [[Get one activity|Post-Activity]]: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/activity/{activity_id}
 
 Shares
-* Get shares: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/shares
-* Add shares: POST /wp-json/dt-posts/v2/{post-type}/{post_id}/shares
-* Remove shares: DELETE /wp-json/dt-posts/v2/{post-type}/{post_id}/shares
+* [[Get shares|Post-Sharing]]: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/shares
+* [[Add shares|Post-Sharing]]: POST /wp-json/dt-posts/v2/{post-type}/{post_id}/shares
+* [[Remove shares|Post-Sharing]]: DELETE /wp-json/dt-posts/v2/{post-type}/{post_id}/shares
 
 Following
 * Get users following: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/following
