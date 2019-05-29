@@ -6,32 +6,32 @@ This page covers endpoints available for all post types like
 ### Endpoints
 
 CRU~~D~~
-* [[Create post]]: POST /wp-json/dt-posts/v2/post-type
-* [[Get post]]: GET /wp-json/dt-posts/v2/post-type/id
-* [[Update post]]: POST /wp-json/dt-posts/v2/post-type/id
+* [[Create post]]: POST /wp-json/dt-posts/v2/{post-type}
+* [[Get post]]: GET /wp-json/{post-type}/v2/post-type/id
+* [[Update post]]: POST /wp-json/dt-posts/v2/{post-type}/id
 
 List
-* [[List posts]]: GET /wp-json/dt-posts/v2/post-type
-* [[List posts for typeaheads|list-posts-compact]]: GET /wp-json/dt-posts/v2/post-type/compact
+* [[List posts]]: GET /wp-json/dt-posts/v2/{post-type}
+* [[List posts for typeaheads|list-posts-compact]]: GET /wp-json/dt-posts/v2/{post-type}/compact
 
 Comments
-* [[Get comment|Post-Comments]]: GET /wp-json/dt-posts/v2/post-type/id/comments
-* [[Create comment|Post-Comments]]: POST /wp-json/dt-posts/v2/post-type/id/comments
-* [[Update comment|Post-Comments]]: POST /wp-json/dt-posts/v2/post-type/id/comments/id
-* [[Delete comment|Post-Comments]]: DELETE /wp-json/dt-posts/v2/post-type/id/comments/id
+* [[Get comment|Post-Comments]]: GET /wp-json/dt-posts/v2/{post-type}/id/comments
+* [[Create comment|Post-Comments]]: POST /wp-json/dt-posts/v2/{post-type}/id/comments
+* [[Update comment|Post-Comments]]: POST /wp-json/dt-posts/v2/{post-type}/id/comments/id
+* [[Delete comment|Post-Comments]]: DELETE /wp-json/dt-posts/v2/{post-type}/id/comments/id
 
 Activity
-* Get all activity: GET /wp-json/dt-posts/v2/post-type/id/activity
-* Get one activity: GET /wp-json/dt-posts/v2/post-type/id/activity/id
+* Get all activity: GET /wp-json/dt-posts/v2/{post-type}/id/activity
+* Get one activity: GET /wp-json/dt-posts/v2/{post-type}/id/activity/activity_id
 
 Shares
-* Get shares: GET /wp-json/dt-posts/v2/post-type/id/shares
-* Add shares: POST /wp-json/dt-posts/v2/post-type/id/shares
-* Remove shares: DELETE /wp-json/dt-posts/v2/post-type/id/shares
+* Get shares: GET /wp-json/dt-posts/v2/{post-type}/id/shares
+* Add shares: POST /wp-json/dt-posts/v2/{post-type}/id/shares
+* Remove shares: DELETE /wp-json/dt-posts/v2/{post-type}/id/shares
 
 Following
-* Get users following: GET /wp-json/dt-posts/v2/post-type/id/following
+* Get users following: GET /wp-json/dt-posts/v2/{post-type}/id/following
 
 Settings
-* Get settings: GET /wp-json/dt-posts/v2/post-type/id/settings
-* Multi_select values: GET /wp-json/dt-posts/v2/post-type/id/multi-select-values
+* Get settings: GET /wp-json/dt-posts/v2/{post-type}/id/settings
+* Multi_select values: GET /wp-json/dt-posts/v2/{post-type}/id/multi-select-values
