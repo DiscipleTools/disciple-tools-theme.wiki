@@ -1,0 +1,45 @@
+## Get Activity
+
+`Get` https://example.com/wp-json/dt-posts/v2/{post_type}/{post_id}/activity
+
+### Returns
+(array) An array of activities. 
+
+Activity list format:
+```
+[
+  {
+    "meta_key":"overall_status",
+    "gravatar":"http:\/\/2.gravatar.com\/avatar\/id?s=16&d=mm&r=g",
+    "name":"Me", //name of the user who did the activity
+    "object_note":"Overall Status: Active",
+    "hist_time":"1559128822", //when the activity happened
+    "meta_id":"150", // the ID of the related post_meta field
+    "histid":"179" // the ID of the activity
+  },
+  {
+    ...activity2...
+  }
+]
+```
+
+
+## Get Singe Activity
+
+`Get` https://example.com/wp-json/dt-posts/v2/{post_type}/{post_id}/activity/{activity_id}
+
+### Returns
+(array) The activity array. 
+
+Activity list format:
+```
+{
+  "meta_key":"overall_status",
+  "gravatar":"http:\/\/2.gravatar.com\/avatar\/id?s=16&d=mm&r=g",
+  "name":"Me", //name of the user who did the activity
+  "object_note":"Overall Status: Active",
+  "hist_time":"1559128822", //when the activity happened
+  "meta_id":"150", // the ID of the related post_meta field
+  "histid":"179" // the ID of the activity
+}
+```
