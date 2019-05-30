@@ -2,8 +2,8 @@
 
 ### Intro
 * [[Contribution-Guidelines]]
-* Extending D.T functionality with a plugin
-* Adding a metrics menu
+* [[Extending D.T functionality with a plugin|plugins]]
+* [[Adding a metrics menu|Custom-Metrics]]
 
 ### Authentication
 * [[JWT Authentication|JWT-Authentication-for-the-mobile-app]]
@@ -18,6 +18,6 @@
 ### D.T Customization
 * [[Adding Fields and Tiles|Adding-fields]]
 * [[Modifying Fields]]
-* [[Hooks]]
+* Hooks
 * [[Custom post types]]
 
