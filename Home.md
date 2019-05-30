@@ -18,7 +18,7 @@
 ### D.T Customization
 * [[Adding Fields and Tiles|Adding-fields]]
 * [[Modifying Fields]]
-* [[Hooks]] Coming soon
+* Hooks
 * [[Custom post types]]
 
 
