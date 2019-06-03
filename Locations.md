@@ -4,7 +4,7 @@ The `locations` field has been removed.
 `geonames` is a field of type 'location'. It is updated the same way connections are. See [Post Types Fields Format](https://github.com/DiscipleTools/disciple-tools-theme/wiki/Post-Types-Fields-Format) for more details
 
 
-#Endpoints
+# Endpoints
 
 ## Search Locations
 `GET` https://example.com/wp-json/dt/v1/mapping_module/search_geonames_by_name
