@@ -115,7 +115,7 @@ $fields = [
 - geonames 
 ```
 $fields = [
-  "geonames" => 123456
+  "geonames" => [ "values" => [ [ "value" => '3017382' ] ] ] //France
 ]
 ```
 
