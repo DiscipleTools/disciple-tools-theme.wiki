@@ -7,7 +7,7 @@ This page covers endpoints available for all post types like
 
 CRU~~D~~
 * [[Create post]]: POST /wp-json/dt-posts/v2/{post-type}
-* [[Get post]]: GET /wp-json/{post-type}/v2/post-type/{post_id}
+* [[Get post]]: GET /wp-json/dt-posts/{post-type}/v2/post-type/{post_id}
 * [[Update post]]: POST /wp-json/dt-posts/v2/{post-type}/{post_id}
 
 List
