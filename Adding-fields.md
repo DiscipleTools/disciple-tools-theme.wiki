@@ -1,7 +1,7 @@
 Don't see something you need? Want to track something different? You can expand Disciple.Tools functionality!
 
 # Adding a field to track
-You need to let Disciple tools that you want to track something new. Fields are defined in the theme's custom post type file. And we give you a way to add to that list using the `dt_custom_fields_settings` filter.
+You need tell Disciple.tools that you want to track something new. Fields are defined in the theme's custom post type file. And we give you a way to add to that list using the `dt_custom_fields_settings` filter.
 
 Here is an example on how to add a spoken language field on the contact:
 
