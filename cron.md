@@ -7,7 +7,7 @@ The solution is to disable the WP cron strategy. To do this, open the wp-config.
 
 `define('DISABLE_WP_CRON', true);`
 
-Then you want to setup a cron on your server or with your hosting service:
+Then you want to setup a cron on your server or with your hosting service to run every 15 mins:
 
 `* /15 * * * * wget -q -O - http://yourdomain.com/wp-cron.php?doing_wp_cron >/dev/null 2>&1`
 
