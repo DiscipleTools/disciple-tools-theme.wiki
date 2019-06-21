@@ -1,6 +1,9 @@
 # Developer Documentation
 
-### Intro
+### Disciple.Tools Setup
+* [[Cron|cron]]
+
+### API Intro
 * [[Contribution-Guidelines]]
 * [[Extending D.T functionality with a plugin|plugins]]
 * [[Adding a metrics menu|Custom-Metrics]]
