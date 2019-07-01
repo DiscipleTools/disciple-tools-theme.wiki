@@ -80,7 +80,7 @@ $fields = [
 ]
 ```
 
-### Date
+### date
 - baptism_date
 ```
 $fields = [
@@ -97,7 +97,7 @@ $fields = [
 ]
 ```
 
-### Number
+### number
 - quick_button_no_answer
 - quick_button_phone_off
 - quick_button_phone_off
@@ -111,7 +111,7 @@ $fields = [
 ]
 ```
 
-### Locations
+### location
 - geonames 
 ```
 $fields = [
@@ -119,7 +119,7 @@ $fields = [
 ]
 ```
 
-### Connections
+### connection
 - groups
 - people_groups
 - baptized_by
@@ -153,6 +153,22 @@ $fields = [
   ]
 ]
 ```
+
+### post_user_meta
+Meta for a post for a specific user. This meta is only accessible by the user who created it and is stored in its own table.
+- reminders
+```
+$fields = [
+  "reminders" => [
+    "values" => [ 
+      [ "value" => "Call again" ],
+      [ "value" => "Call again", date => "2018-01-01" ], //optional date value
+      [ "id" => 43, "delete" => true ] //delete user the meta id.
+    ]
+  ]
+]
+```
+
 
 
 
