@@ -15,7 +15,7 @@ List
 * [[List posts for typeaheads|list-posts-compact]]: GET /wp-json/dt-posts/v2/{post-type}/compact
 
 Comments
-* [[Get comment|Post-Comments]]: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/comments
+* [[Get comments|Post-Comments]]: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/comments
 * [[Create comment|Post-Comments]]: POST /wp-json/dt-posts/v2/{post-type}/{post_id}/comments
 * [[Update comment|Post-Comments]]: POST /wp-json/dt-posts/v2/{post-type}/{post_id}/comments/{comment_id}
 * [[Delete comment|Post-Comments]]: DELETE /wp-json/dt-posts/v2/{post-type}/{post_id}/comments/{comment_id}
