@@ -2,6 +2,10 @@
 
 `Get` https://example.com/wp-json/dt-posts/v2/{post_type}/{post_id}/comments
 
+### Parameters
+- **number** (int) optional. How many comments to return
+- **offset** (int) optional. How many comments to skip (for pagination)
+
 ### Returns
 (array) An array of comments. For comment format see https://codex.wordpress.org/Function_Reference/get_comment
 
