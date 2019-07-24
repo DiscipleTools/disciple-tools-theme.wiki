@@ -3,8 +3,8 @@
 `Get` https://example.com/wp-json/dt-posts/v2/{post_type}/{post_id}/activity
 
 ### Parameters
-- **number** (int) optional. How many comments to return
-- **offset** (int) optional. How many comments to skip (for pagination)
+- **number** (int) optional. How many activities to return
+- **offset** (int) optional. How many activities to skip (for pagination)
 
 ### Returns
 (array) An array of activities. 
