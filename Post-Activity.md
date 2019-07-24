@@ -7,7 +7,13 @@
 - **offset** (int) optional. How many activities to skip (for pagination)
 
 ### Returns
-(array) An array of activities. 
+```
+[ 
+   activity: (array) An array of activities. See below for format.
+   total: (int) the number of activities in total
+]
+```
+
 
 Activity list format:
 ```
