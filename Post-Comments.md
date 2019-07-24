@@ -7,8 +7,12 @@
 - **offset** (int) optional. How many comments to skip (for pagination)
 
 ### Returns
-(array) An array of comments. For comment format see https://codex.wordpress.org/Function_Reference/get_comment
-
+```
+[ 
+   comments: (array) An array of comments.
+   total: (int) the number of comment in total
+]
+```
 
 ## Create a comment
 
