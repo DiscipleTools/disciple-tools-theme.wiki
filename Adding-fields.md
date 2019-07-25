@@ -1,5 +1,7 @@
 Don't see something you need? Want to track something different? You can expand Disciple.Tools functionality!
 
+See https://github.com/DiscipleTools/disciple-tools-starter-plugin-template/tree/tile_and_field_example branch for the implemented example.
+
 # Adding a field to track
 You need tell Disciple.tools that you want to track something new. Fields are defined in the theme's custom post type file. And we give you a way to add to that list using the `dt_custom_fields_settings` filter.
 
