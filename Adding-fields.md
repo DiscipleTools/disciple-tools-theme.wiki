@@ -78,9 +78,9 @@ function dt_add_section( $section ){
             foreach ( $contact_fields["language"]["default"] as $key => $value ){
                 if ( $contact["language"]["key"] === $key ) {
                     ?>
-                    <option value="<?php echo esc_html( $key ) ?>" selected><?php echo esc_html( $value ); ?></option>
+                    <option value="<?php echo esc_html( $key ) ?>" selected><?php echo esc_html( $value["label"] ); ?></option>
                 <?php } else { ?>
-                    <option value="<?php echo esc_html( $key ) ?>"><?php echo esc_html( $value ); ?></option>
+                    <option value="<?php echo esc_html( $key ) ?>"><?php echo esc_html( $value["label"] ); ?></option>
                 <?php }
             }
             ?>
