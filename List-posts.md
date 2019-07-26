@@ -178,7 +178,7 @@ let queryParametersString = jQuery.param(searchParameters)
 // seeker_path%5B%5D=none&overall_status%5B%5D=active&overall_status%5B%5D=-closed&sources%5B%5D=instagram&sort=post_date
 
 //query away with:
-let queryString = `https://example.com/wp-json/dt-posts/v2/contacts/search?${queryParametersString}`;
+let queryString = `https://example.com/wp-json/dt-posts/v2/contacts/?${queryParametersString}`;
 ```
 
 ## Returns
