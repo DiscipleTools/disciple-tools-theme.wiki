@@ -99,8 +99,6 @@ $fields = [
 
 ### number
 - quick_button_no_answer
-- quick_button_phone_off
-- quick_button_phone_off
 - quick_button_contact_established
 - quick_button_meeting_scheduled
 - quick_button_meeting_complete
