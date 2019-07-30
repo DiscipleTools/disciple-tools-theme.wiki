@@ -33,5 +33,5 @@ Following
 * [[Get users following|Post-Following]]: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/following
 
 Settings
-* Get settings: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/settings
-* Multi_select values: GET /wp-json/dt-posts/v2/{post-type}/{post_id}/multi-select-values
+* Get settings: GET /wp-json/dt-posts/v2/{post-type}/settings
+* Multi_select values: GET /wp-json/dt-posts/v2/{post-type}/multi-select-values
