@@ -110,10 +110,10 @@ $fields = [
 ```
 
 ### location
-- geonames 
+- location_grid 
 ```
 $fields = [
-  "geonames" => [ "values" => [ [ "value" => '3017382' ] ] ] //France
+  "locations" => [ "values" => [ [ "value" => '3017382' ] ] ] //France
 ]
 ```
 
