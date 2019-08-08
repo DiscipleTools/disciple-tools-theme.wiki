@@ -1,14 +1,14 @@
 # Changes
-Locations appear as the `geonames` field on contacts and groups.
+Locations appear as the `location_grid` field on contacts and groups.
 The old `locations` field has been removed.
 
-`geonames` is a field of type 'location'. It is updated the same way connections are. See [Post Types Fields Format](https://github.com/DiscipleTools/disciple-tools-theme/wiki/Post-Types-Fields-Format) for more details
+`location_grid` is a field of type 'location'. It is updated the same way connections are. See [Post Types Fields Format](https://github.com/DiscipleTools/disciple-tools-theme/wiki/Post-Types-Fields-Format) for more details
 
 
 # Endpoints
 
 ## Search Locations
-`GET` https://example.com/wp-json/dt/v1/mapping_module/search_geonames_by_name
+`GET` https://example.com/wp-json/dt/v1/mapping_module/search_location_grid_by_name
 
 Requires permission: `access_{post_type}`
 
@@ -22,13 +22,13 @@ Requires permission: `access_{post_type}`
 ### Returns
 ```
 {
-  geonames: [
+  location_grid: [
    {
      ID : 6255147,
      name: 'Asia',
    },
-   { ... geoname2 ... }
+   { ... location_grid_id 2 ... }
   ], 
-  total: 339 // the total number of geonamse matching the search
+  total: 339 // the total number of location_grid_ids matching the search
 }
 ```
