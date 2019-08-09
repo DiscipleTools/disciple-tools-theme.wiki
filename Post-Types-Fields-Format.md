@@ -113,7 +113,7 @@ $fields = [
 - location_grid 
 ```
 $fields = [
-  "locations" => [ "values" => [ [ "value" => '3017382' ] ] ] //France
+  "location_grid" => [ "values" => [ [ "value" => '3017382' ] ] ] //France
 ]
 ```
 
