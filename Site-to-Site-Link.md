@@ -78,7 +78,7 @@ create_contact = (fields)=>{
   let options = {
     method: "POST",
     uri: 'https://example.disciple.tools/wp-json/dt/v1/contact/create',
-    body: fields
+    body: fields,
     auth: {
         'bearer': transfer_token
     },
