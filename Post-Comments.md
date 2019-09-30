@@ -24,6 +24,15 @@
 
 Query params: add `?silent=true` to disable notifications
 
+**@mentions** Mention are used to make sure a user sees a comment and gets a notification.
+This example @mentions user with id 46 and will display bob as the name of the user.
+```
+{
+	"comment": "@[bob](46) this is a mention notification"
+}
+```
+
+
 ### Returns
 (object) The default wordpress comment. See https://codex.wordpress.org/Function_Reference/get_comment
 
