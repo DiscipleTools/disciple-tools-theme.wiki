@@ -13,7 +13,7 @@
 ### Rest API
 * [[Posts: Contacts, groups, etc|Post-Types]]
 * [[Locations]]
-* Users
+* [[Users]]
 * [[Fields Format|Post-Types-Fields-Format]]
 
 
