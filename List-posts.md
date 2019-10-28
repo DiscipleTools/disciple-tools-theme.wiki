@@ -151,13 +151,15 @@ let searchParameters = {
 ```
 
 ### Paging Parameters
-**offset** (integer) the number of records to skip. Each page will contain a maximum of 100 records 
+**offset** (integer) the number of records to skip.
+**limit** (integer) the number of records to include in the response. Default is 100. Warning: a large number may cause a server memory error.
 
 Example:
 ```
-// get second page of records 100
+// get second page of records with each page having 100. 
 let searchParameters = {
-  offset: 100
+  offset: 100,
+  limit: 100
 }
 ```
 
