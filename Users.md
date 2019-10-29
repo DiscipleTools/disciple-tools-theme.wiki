@@ -30,7 +30,7 @@
 
 ### Parameters
 - **s** (string) optional. Search user display names
-- **get_all** (string) optional. "1" for true
+- **get_all** (string) optional. Return all the users. Default false.  "1" for true
 
 ### Returns
 ```
