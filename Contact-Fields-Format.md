@@ -1,5 +1,5 @@
 Fields have different types. Each type will need it's own syntax.
-The list of fields will changed based on your install. For a list of available fields have a look at: [Contact Post Type page](https://github.com/DiscipleTools/disciple-tools-theme/blob/master/dt-contacts/contacts-post-type.php)
+The list of fields will changed based on your install. For a list of available fields have a look at: [Contact Post Type page](https://github.com/DiscipleTools/disciple-tools-theme/blob/master/dt-contacts/contacts-post-type.php). You can see your install's list of fields using the Fields Explorer under the "Utilities (DT)" admin menu (`/wp-admin/admin.php?page=dt_utilities&tab=fields`).
 
 ### Text
 Field examples:
