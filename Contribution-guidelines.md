@@ -9,11 +9,13 @@ Make sure you look for these in PHP, HTML and JavaScript code.
 ### PHPCS
 We use [PHPCS](https://github.com/squizlabs/PHP_CodeSniffer) and [PHPCS WordPress Coding Standards](https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards) to test for syntax errors, security vulnerabilities and some styling rules. We expect your commits to pass these tests.
 
+Run `composer install` or `composer update` first.
+
 In the theme you can run `./tests/test_phpcs.sh` or create a pull request to our repo and Travis CI will run the tests for you.
 
 If you are working on a plugin based off our starter plugin run `./includes/admin/test/test_phpcs.sh`
 
-You might need to run `composer install` first.
+
 
 Note: rules for PHPCS are located in the `phpcs.xml` file. We sometimes update the rule list as PHPCS updates. We’ll update the [starter plugin](https://github.com/DiscipleTools/disciple-tools-starter-plugin) `phpcs.xml`, you might want to look there to get the latest version.
 
