@@ -93,7 +93,7 @@ let searchParameters = {
 }
 ```
 **location**
-- geonames
+- location_grid
 
 Example: 
 ```
