@@ -97,9 +97,9 @@ let searchParameters = {
 
 Example: 
 ```
-// get contacts in location with geoname id 123456
+// get contacts in location with location_grid (in the dt_location_grid table grid_id) id 123456
 let searchParameters = {
-  geonames: [ 123456 ]
+  location_grid: [ 123456 ]
 }
 ```
 
