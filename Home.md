@@ -22,7 +22,7 @@
 ### D.T Customization
 * [[Adding Fields and Tiles|Adding-fields]]
 * [[Modifying Fields]]
-* Hooks
+* [[Hooks]]
 * [[Custom post types]]
 
 
