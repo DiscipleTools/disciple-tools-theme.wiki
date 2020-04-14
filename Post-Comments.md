@@ -5,6 +5,7 @@
 ### Parameters
 - **number** (int) optional. How many comments to return
 - **offset** (int) optional. How many comments to skip (for pagination)
+- **comment_type** (string) optional. The comment type. Default: 'comment'
 
 ### Returns
 ```
