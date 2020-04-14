@@ -5,7 +5,6 @@
 ### Parameters
 - **number** (int) optional. How many comments to return
 - **offset** (int) optional. How many comments to skip (for pagination)
-- **comment_type** (string) optional. The comment type. Default: 'comment'
 
 ### Returns
 ```
@@ -22,6 +21,7 @@
 ### Parameters
 - **comment** (string) the body of the comment. 
 - **date** (string) optional. format "Y-m-d H:i:s"
+- **comment_type** (string) optional. The comment type. Default: 'comment'
 
 Query params: add `?silent=true` to disable notifications
 
