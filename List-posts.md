@@ -151,8 +151,8 @@ let searchParameters = {
 ```
 
 ### Paging Parameters
-**offset** (integer) the number of records to skip.
-**limit** (integer) the number of records to include in the response. Default is 100. Warning: a large number may cause a server memory error.
+**offset** (integer) the number of records to skip. Optional.
+**limit** (integer) the number of records to include in the response. Default is 100. Warning: a large number may cause a server memory error. Optional.
 
 Example:
 ```
@@ -160,6 +160,16 @@ Example:
 let searchParameters = {
   offset: 100,
   limit: 100
+}
+```
+
+### Specifying and limiting returned fields
+**fields_to_return** (array) the fields to return. Optional.
+
+Example:
+```
+let searchParameters = {
+  fields_to_return = [ 'group_status', 'group_type', 'member_count', 'leaders', 'location_grid', 'last_modified', 'requires_updated' ]
 }
 ```
 
