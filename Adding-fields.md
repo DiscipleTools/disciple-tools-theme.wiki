@@ -104,4 +104,14 @@ function dt_add_section( $section ){
 ### End result
 ![End result](https://github.com/DiscipleTools/disciple-tools-theme/blob/master/dt-assets/images/wiki/new_section_example.png)
 
+# Add field to site search
+If you want the custom field to be searched when using the contact/group search, you can add the field name to the list of fields to be searched using the `dt_search_extra_post_meta_fields` filter.
 
+```
+add_filter( "dt_search_extra_post_meta_fields", "dt_search_fields", 10, 1 );
+function dt_search_fields( array $fields ) {
+    //add the "language" field added in the dt_contact_fields function to search
+    array_push( $fields, "language" );
+    return $fields;
+}
+```
