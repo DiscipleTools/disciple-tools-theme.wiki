@@ -58,7 +58,9 @@ let searchParameters = {
 }
 ```
 **key_select, multi_select** (array)
- - overall_stats
+ - overall_status (contacts)
+ - group_status (groups)
+ - status (other post types)
  - milestones
  - age
  - etc
