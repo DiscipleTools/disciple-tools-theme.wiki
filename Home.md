@@ -1,2 +1,2 @@
 
-Developer Documentation has been move to [https://disciple.tools/dev-docs/](https://disciple.tools/dev-docs/)
+Developer Documentation has been move to [https://developers.disciple.tools/](https://developers.disciple.tools/)
